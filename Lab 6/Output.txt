@@ -1,0 +1,10 @@
+//Output obtained for process_approach.c after running the program
+~/Documents/Web Technology/output
+❯ ./"process_approach"
+[Parent Process] Forking children to perform parallel calculations...
+
+[Child Process 1] Math: 10 + 5 = 15
+[Child Process 2] Math: 50 + 25 = 75
+[Child Process 3] Math: 100 + 200 = 300
+
+[Parent Process] All children finished their work. Exiting.
