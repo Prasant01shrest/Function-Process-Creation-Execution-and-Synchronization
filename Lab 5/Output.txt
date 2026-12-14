@@ -1,0 +1,21 @@
+//Showcasing the outputs obtained after compiling and running the programs in lab 5
+
+//yanr.c
+~/Documents/Web Technology/output
+❯ ./"yanr"
+Sum is: 8
+
+//yayr.c
+~/Documents/Web Technology/output
+❯ ./"yayr"
+Result: 8
+
+//nanr.c
+~/Documents/Web Technology/output
+❯ ./"nanr"
+No arguments and No return!
+
+//nayr.c
+~/Documents/Web Technology/output
+❯ ./"nayr"
+Got: 42
